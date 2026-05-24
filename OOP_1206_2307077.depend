@@ -1,0 +1,36 @@
+# depslib dependency file v1.0
+1763939302 source:d:\1_2resources\cse1206\oop_1206_2307077\election.cpp
+	"election.h"
+	<iostream>
+	<fstream>
+
+1763942602 d:\1_2resources\cse1206\oop_1206_2307077\election.h
+	"person.h"
+	"utils.h"
+	<fstream>
+	<map>
+	<algorithm>
+	<iomanip>
+
+1763942889 d:\1_2resources\cse1206\oop_1206_2307077\person.h
+	<iostream>
+	<string>
+	<vector>
+	<map>
+
+1763938357 d:\1_2resources\cse1206\oop_1206_2307077\utils.h
+	<iostream>
+	<string>
+	<conio.h>
+	<vector>
+
+1763939367 source:d:\1_2resources\cse1206\oop_1206_2307077\main.cpp
+	"election.h"
+
+1763943026 source:d:\1_2resources\cse1206\oop_1206_2307077\person.cpp
+	"person.h"
+	<iostream>
+
+1763938357 source:d:\1_2resources\cse1206\oop_1206_2307077\ultils.cpp
+	"utils.h"
+
